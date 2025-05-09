@@ -1,7 +1,7 @@
 # SHOW OFF:
 voici la représentation .NET de notre WPF
 
-
+![login](https://github.com/DiegoFanara/projet-FRDM/blob/devDiego2/imgs/image_login.jpg)
 
 # GETTING STARTED:
 
