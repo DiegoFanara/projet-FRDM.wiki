@@ -23,6 +23,6 @@ version .NET 8 dans WPF
 
 # CONTRIBUTEUR
 
-Fanara Alvarez, Diego (UI Designer),
-Mikhaël, François (**),
-Frédérick, Forget (**),
+Fanara Alvarez, Diego (UI Designer, Project Manager),
+Mikhaël, François (Coordinateur),
+Frédérick, Forget (Lead DEV),
