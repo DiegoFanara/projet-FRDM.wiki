@@ -37,3 +37,22 @@ cd projet-FRDM
 #    b) Ou via CLI :
 dotnet restore SpotManager/SpotManager.sln
 dotnet build   SpotManager/SpotManager.sln
+
+# 3. Fork le dépôt et créez une branche dédiée
+git checkout -b feature/ma-fonctionnalite
+
+# 4. Commitez vos modifications
+git commit -m "Ajoute ma fonctionnalité"
+
+# 5. Poussez la branche sur votre fork :
+git push origin feature/ma-fonctionnalite
+
+```
+
+## 4. Équipe
+
+| Rôle | Nom | Responsabilités clés |
+|------|-----|----------------------|
+| **UI Designer & Chef de projet** | Diego **Fanara Alvarez** | Conception de l’interface, planification et suivi du projet |
+| **Coordinateur** | François **Mikhaël** | Synchronisation de l’équipe, gestion des priorités et du backlog |
+| **Lead Developer** | Frédérick **Forget** | Architecture logicielle, revue de code, encadrement technique |
